@@ -1,0 +1,12 @@
+{
+  "default_root_path": "",
+  "report_output_directory": "reports",
+  "data_files": {
+    "city_names": "data/city_names.txt",
+    "person_names": "data/person_names.txt"
+  },
+  "logs_directory": "logs",
+  "default_rule": "",
+  "dry_run_default": true
+}
+

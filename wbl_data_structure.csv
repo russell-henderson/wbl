@@ -1,0 +1,6 @@
+full_path,relative_path,name,item_type,extension,size_bytes,created_at,modified_at,depth,parent_directory,line_count,size_kb
+F:\wbl\export-directory-structure.ps1,export-directory-structure.ps1,export-directory-structure.ps1,File,.ps1,1067,2025-07-12 19:45:50,2025-03-18 03:29:03,1,wbl,31,1.04
+F:\wbl\list.txt,list.txt,list.txt,File,.txt,11444,2025-07-12 19:45:50,2025-03-18 03:29:41,1,wbl,207,11.18
+F:\wbl\mass.ps1,mass.ps1,mass.ps1,File,.ps1,5490,2025-07-12 19:45:50,2025-03-18 03:41:06,1,wbl,66,5.36
+F:\wbl\RenameFiles.ps1,RenameFiles.ps1,RenameFiles.ps1,File,.ps1,2374,2025-07-12 19:45:50,2025-03-18 03:35:18,1,wbl,35,2.32
+F:\wbl\tree.py,tree.py,tree.py,File,.py,2503,2025-07-12 19:45:50,2025-03-18 02:47:25,1,wbl,75,2.44

@@ -1,0 +1,65 @@
+.plan-summary {
+  margin-top: 2rem;
+}
+
+.plan-summary h2 {
+  margin-top: 0;
+  color: #2c3e50;
+}
+
+.plan-summary h3 {
+  margin-top: 1rem;
+  color: #34495e;
+}
+
+.summary-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding: 1rem;
+  background-color: #f8f9fa;
+  border-radius: 4px;
+}
+
+.stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stat-label {
+  font-weight: bold;
+  color: #555;
+}
+
+.stat-value {
+  color: #2c3e50;
+}
+
+.stat-value.success {
+  color: #27ae60;
+}
+
+.stat-value.error {
+  color: #e74c3c;
+}
+
+.error-messages {
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color: #fee;
+  border-radius: 4px;
+  border-left: 4px solid #e74c3c;
+}
+
+.error-messages ul {
+  margin: 0.5rem 0 0 0;
+  padding-left: 1.5rem;
+}
+
+.error-messages li {
+  margin: 0.5rem 0;
+  color: #c0392b;
+}
+
